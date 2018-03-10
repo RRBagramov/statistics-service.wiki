@@ -16,7 +16,7 @@
 * В директории statistics-service\src\main\resources откройте файл "application.properties" текстовым редактором и в строках "spring.datasource.username" и "spring.datasource.password" напишите корректные данные 
 ### Сборка и запуск
 1. Откройте командную строку 
-2. Перейдите в главную директорию проекта командой cd
+2. Перейдите в главную директорию проекта командой cd, указав путь
 3. И выполните команду mvn package && java -jar target/statistics-app-bl-1.0.jar
 ### Проверка
 Проверку производить по описанию [API](https://github.com/RobertBag/statistics-service/wiki/API).
